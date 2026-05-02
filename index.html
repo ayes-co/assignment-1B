@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 01</title>
+</head>
+<body>
+    <h1>Assignment 01</h1>
+
+    <!-- Q1: Student Marks System -->
+    <div>
+        <h2>Q1: Student Marks System</h2>
+        <p>Subject 1 Marks: <input type="text" id="marks1" placeholder="Enter marks 0-100"></p>
+        <p>Subject 2 Marks: <input type="text" id="marks2" placeholder="Enter marks 0-100"></p>
+        <button onclick="checkStudentResult()">Check Result</button>
+        <p>Result: <span id="result1"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q2: Login System -->
+    <div>
+        <h2>Q2: Login System</h2>
+        <p>Username: <input type="text" id="username" placeholder="Enter username"></p>
+        <p>Password: <input type="password" id="password" placeholder="Enter password"></p>
+        <button onclick="checkLogin()">Login</button>
+        <button onclick="resetLogin()">Reset</button>
+        <p>Result: <span id="result2"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q3: Billing System -->
+    <div>
+        <h2>Q3: Billing System</h2>
+        <p>Product Name: <input type="text" id="productName" placeholder="Enter product name"></p>
+        <button onclick="calculateBill()">Calculate Bill</button>
+        <p>Result: <span id="result3"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q4: Working Hours System -->
+    <div>
+        <h2>Q4: Working Hours System</h2>
+        <p>Hours Worked: <input type="text" id="hoursWorked" placeholder="Enter hours 0-24"></p>
+        <button onclick="checkWorkingStatus()">Check Status</button>
+        <p>Result: <span id="result4"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q5: Password Checking System -->
+    <div>
+        <h2>Q5: Password Checking System</h2>
+        <p>Password: <input type="text" id="checkPassword" placeholder="Enter password"></p>
+        <button onclick="checkPasswordStrength()">Check Strength</button>
+        <p>Result: <span id="result5"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q6: Bank Deposit System -->
+    <div>
+        <h2>Q6: Bank Deposit System</h2>
+        <p>Current Balance: <input type="text" id="currentBalance" value="0"></p>
+        <p>Deposit Amount: <input type="text" id="depositAmount" placeholder="Enter deposit amount"></p>
+        <button onclick="makeDeposit()">Make Deposit</button>
+        <p>Result: <span id="result6"></span></p>
+    </div>
+    <hr>
+
+    <!-- Q7: Attendance System -->
+    <div>
+        <h2>Q7: Attendance System</h2>
+        <p>Days Present: <input type="text" id="daysPresent" placeholder="Enter days out of 30"></p>
+        <button onclick="checkAttendance()">Check Attendance</button>
+        <p>Result: <span id="result7"></span></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
